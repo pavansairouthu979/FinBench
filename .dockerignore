@@ -1,0 +1,8 @@
+__pycache__/
+*.db*
+.venv/
+.env
+*.pt
+.git
+.data/
+adapter/

@@ -1,0 +1,75 @@
+{
+  "label": "All available",
+  "title": "4 strategies \u00d7 3 questions",
+  "summary": "Numeric match on a small ordered sample. Expand the run before drawing conclusions.",
+  "rows": [
+    [
+      "Zero-shot",
+      "0/3 correct \u00b7 3.42s/question \u00b7 382 total tokens",
+      0.0
+    ],
+    [
+      "what is the net change in net revenue during 2015 for entergy corporation?",
+      "Predicted The net change in net revenue during 2015 \u00b7 expected 94.0 \u00b7 miss"
+    ],
+    [
+      "what percentage of total facilities as measured in square feet are leased?",
+      "Predicted (square feet in millions ) 2.1 / \u00b7 expected 0.14464 \u00b7 miss"
+    ],
+    [
+      "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+      "Predicted 139.9% \u00b7 expected 0.09864 \u00b7 miss"
+    ],
+    [
+      "One-shot",
+      "0/3 correct \u00b7 5.82s/question \u00b7 466 total tokens",
+      0.0
+    ],
+    [
+      "what is the net change in net revenue during 2015 for entergy corporation?",
+      "Predicted 25 \u00b7 expected 94.0 \u00b7 miss"
+    ],
+    [
+      "what percentage of total facilities as measured in square feet are leased?",
+      "Predicted 25 \u00b7 expected 0.14464 \u00b7 miss"
+    ],
+    [
+      "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+      "Predicted 10.5 \u00b7 expected 0.09864 \u00b7 miss"
+    ],
+    [
+      "Retrieval",
+      "0/3 correct \u00b7 3.33s/question \u00b7 717 total tokens \u00b7 evidence recall@2 100%",
+      0.0
+    ],
+    [
+      "what is the net change in net revenue during 2015 for entergy corporation?",
+      "Predicted The net change in net revenue during 2015 \u00b7 expected 94.0 \u00b7 miss"
+    ],
+    [
+      "what percentage of total facilities as measured in square feet are leased?",
+      "Predicted The answer is: \u00b7 expected 0.14464 \u00b7 miss"
+    ],
+    [
+      "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+      "Predicted ( in millions ) the net change for the year of \u00b7 expected 0.09864 \u00b7 miss"
+    ],
+    [
+      "LoRA",
+      "0/3 correct \u00b7 1.57s/question \u00b7 382 total tokens",
+      0.0
+    ],
+    [
+      "what is the net change in net revenue during 2015 for entergy corporation?",
+      "Predicted The net change in net revenue during 2015 \u00b7 expected 94.0 \u00b7 miss"
+    ],
+    [
+      "what percentage of total facilities as measured in square feet are leased?",
+      "Predicted (square feet in millions ) 2.1 / \u00b7 expected 0.14464 \u00b7 miss"
+    ],
+    [
+      "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+      "Predicted 139.9 / 375 = \u00b7 expected 0.09864 \u00b7 miss"
+    ]
+  ]
+}
