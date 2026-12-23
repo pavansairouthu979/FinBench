@@ -43,3 +43,13 @@ def load(split, n):
         if len(examples) == n:
             break
     return examples
+
+
+def prepared(split, n):
+    if n < 0:
+        raise ValueError("Use 0 for all rows or a positive count")
+    path = Path(".data") / (split + ".numeric.json")
+    rows = (
+        json.loads(path.read_text(encoding="utf8")) if path.exists() else load(split, 0)
+    )
+    return rows[: n or None]

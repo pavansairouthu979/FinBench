@@ -6,3 +6,7 @@ __pycache__/
 .git
 .data/
 adapter/
+
+data/
+venv/
+.cache/

@@ -1,7 +1,7 @@
 from peft import LoraConfig, get_peft_model
 import torch
 from modeling import load_model, prompt
-from dataset import load
+from dataset import prepared
 
 
 def train(n=8):
@@ -19,7 +19,7 @@ def train(n=8):
     model.train()
     model.print_trainable_parameters()
     opt = torch.optim.AdamW(model.parameters(), lr=0.0003)
-    for i, (q, context, answer) in enumerate(load("train", n)):
+    for i, (q, context, answer) in enumerate(prepared("train", n)):
         prefix = tok.encode(prompt(q, context))
         ids = torch.tensor(
             [
@@ -40,4 +40,8 @@ def train(n=8):
 
 
 if __name__ == "__main__":
-    train()
+    import argparse
+
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--limit", type=int, default=8)
+    train(parser.parse_args().limit)

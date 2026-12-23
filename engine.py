@@ -4,7 +4,7 @@ from contextlib import nullcontext
 from pydantic import BaseModel, Field
 from sklearn.feature_extraction.text import TfidfVectorizer
 from peft import PeftModel
-from dataset import load
+from dataset import prepared
 from modeling import load_model, prompt, torch
 
 name = "FinBench"
@@ -45,7 +45,7 @@ def setup():
     global model, tok, data, index, documents, adapted
     if model is not None:
         return
-    data = load("test", 16)
+    data = prepared("test", 0)
     index = TfidfVectorizer(stop_words="english")
     documents = index.fit_transform([row[1] for row in data])
     base, tok = load_model()
